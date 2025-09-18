@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html  lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Care Compass Hospitals - Sri Lankan Healthcare Provider| Kandy - Colombo - Kurunegala</title>
+        <link rel="shortcut icon" type="logo" href="img/icon.jpg">
+
+
+        <!-- font link-->
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+        <!--css file link-->
+        <link rel="stylesheet" href="styleonlinep.css">
+
+        <!--js file link-->
+        <script src="onlinepayment.js"></script>
+
+    </head>
+
+    <body>
+        <!--heder start-->
+        <header class="header">
+            <a href="#" class="logo"><i class="fas fa-heartbeat"></i>Care Compass Hospitals</a>
+
+            <nav class="navbar">
+                <a href="home.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="doctors.html">Doctors</a>
+                <a href="book.html">Book</a>
+                <a href="labroratories.html">Laboratories</a>
+                <a href="contactus.html">Contact Us</a>
+            </nav>
+
+            <div id="menu-btn" class="fas fa-bars"></div>
+        </header>
+        <!--heder end-->
+
+        <!--home section start-->
+        <section class="home" id="home">
+
+            <div class="image">
+                <img src="img/onlinepayment.jpeg" alt="Hospitals">
+            </div>
+
+            <div class="content">
+                <h3><b>Online Payments</b></h3> <br>
+                <p>Care Compass Hospitals</p>
+
+            </div>
+        </section>
+        <!--home section end-->
+
+
+        <!--online payment section start-->
+
+    <div class="container">
+        <h1>Payment Information</h1>
+        <form action="onlinepayment.php" method="post" id="paymentForm">
+            <div class="form-group">
+                <select name="hospital" id="hospital" required>
+                    <option value="" disabled selected>Select the Hospital</option>
+                    <option value="Care Compass Hospitals-Colombo">Care Compass Hospitals-Colombo</option>
+                    <option value="Care Compass Hospitals-Kandy">Care Compass Hospitals-Kandy</option>
+                    <option value="Care Compass Hospitals-Kurunegala">Care Compass Hospitals-Kurunegala</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="text" name="invoice_no" placeholder="Invoice No." required>
+                <input type="text" name="patient_name" placeholder="Patient Name" required>
+            </div>
+            <div class="form-group">
+                <input type="number" name="amount" placeholder="Amount" required>
+            </div>
+            <div class="form-group">
+                <h1>Payer Information</h1>
+                <input type="text" name="payer_name" placeholder="Payer Name" required>
+                <input type="text" name="nationalId" placeholder="NIC No." required>
+            </div>
+            <div class="form-group">
+                <input type="text" name="contact_no" placeholder="Contact No." required>
+            </div>
+            <div class="form-group">
+                <textarea name="address" placeholder="Address" rows="3" required></textarea>
+            </div>
+            <div class="form-group">
+                <label>Payment Type</label>
+                <div class="payment-options">
+                    <input type="radio" name="payment_type" value="visa"required> Visa/MasterCard <br> <br>
+                    <input type="radio" name="payment_type" value="amex" required> Amex
+                </div>
+            </div>
+            <div class="form-group">
+                <input type="checkbox" name="terms" required> I Agree <a href="#">Terms of Use</a>
+            </div>
+            <div class="form-group">
+                <div class="captcha">
+                    
+                    <div class="g-recaptcha" data-sitekey="your-site-key"></div>
+                </div>
+            </div>
+            <button type="submit">Pay Now</button>
+        </form>
+    </div>
+
+
+        <!--online payment section end-->
+
+
+        <!--footer section start-->
+
+        <section class="footer">
+
+            <div class="box-container">
+
+                <div class="box">
+                    <h3>Quick Links</h3>
+                    <a href="home.html"> <i class="fas fa-chevron-right"></i> Home </a>
+                    <a href="services.html"> <i class="fas fa-chevron-right"></i> Services </a>
+                    <a href="about.html"> <i class="fas fa-chevron-right"></i> About </a>
+                    <a href="doctors.html"> <i class="fas fa-chevron-right"></i> Doctors </a>
+                    <a href="book.html"> <i class="fas fa-chevron-right"></i> Book </a>
+                    <a href="labroratories.html"> <i class="fas fa-chevron-right"></i> Laboratories </a>
+                    <a href="contactus.html"> <i class="fas fa-chevron-right"></i> Contact Us </a>
+                </div>
+
+                <div class="box">
+                    <h3>Our Network</h3>
+                    <a href="onlinepayment.html"> <i class="fas fa-chevron-right"></i> Online Payment </a>
+                    <a href="book.html"> <i class="fas fa-chevron-right"></i> Book </a>
+                    <a href="registration.html"> <i class="fas fa-chevron-right"></i> Patient Registration Form </a>
+                    <a href="labroratories.html"> <i class="fas fa-chevron-right"></i> Laboratories </a>
+                    <a href="contactus.html"> <i class="fas fa-chevron-right"></i> Care Compass Hospitals-Colombo </a>
+                    <a href="contactus.html"> <i class="fas fa-chevron-right"></i> Care Compass Hospitals-Kandy </a>
+                    <a href="contactus.html"> <i class="fas fa-chevron-right"></i> Care Compass Hospitals-Kurunegala </a>
+                </div>
+
+                <div class="box">
+                    <h3>Contact Info</h3>
+                    <a href="#"> <i class="fas fa-phone"></i> +011 222 2222 </a>
+                    <a href="#"> <i class="fas fa-phone"></i> +011 333 2222 </a>
+                    <a href="#"> <i class="fas fa-envelope"></i> carecompasshospitals@headoffice.com </a>
+                    <a href="#"> <i class="fas fa-envelope"></i> carecompasshospitals@kandy.com </a>
+                    <a href="#"> <i class="fas fa-envelope"></i> carecompasshospitals@kurunegala.com </a>
+                    <a href="#"> <i class="fas fa-map-marker-alt"></i> 15/A, Galle Road, Colombo</a>
+                    <a href="#"> <i class="fas fa-map-marker-alt"></i> 25, D. S. Senanayake Street, Kandy</a>
+                    <a href="#"> <i class="fas fa-map-marker-alt"></i> 22, Kandy Road, Kurunegala </a>
+                </div>
+
+                <div class="box">
+                    <h3>Follow Us</h3>
+                    <a href="#"> <i class="fab fa-facebook"></i> facebook </a>
+                    <a href="#"> <i class="fab fa-twitter"></i> twitter </a>
+                    <a href="#"> <i class="fab fa-whatsapp"></i> whatsapp </a>
+                    <a href="#"> <i class="fab fa-instagram"></i> instagram </a>
+                    <a href="#"> <i class="fab fa-linkedin"></i> linkedin </a>
+                    <a href="#"> <i class="fab fa-pinterest"></i> pinterest </a>
+                </div>
+
+            </div>
+            <div class="credit">Created by <span> Ruwanki Anuththari </span> - all rights reserved</div>
+
+        </section>
+
+
+         <!--footer section end-->
+
+
+         <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+         <script src="onlinepayment.js"></script>
+
+
+    </body>
+    
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html  lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Care Compass Hospitals - Sri Lankan Healthcare Provider| Kandy - Colombo - Kurunegala</title>
+        <link rel="shortcut icon" type="logo" href="img/icon.jpg">
+
+        <!-- font link-->
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+        <!--css file link-->
+        <link rel="stylesheet" href="styleindex.css">
+
+
+
+    </head>
+    <body>
+        <div class="container" id="signUp" style="display: none;">
+            <h1 class="form-title">Hospital Staff Registration Form</h1>
+            <form method="post" action="main1.php">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" name="firstName" id="firstName" placeholder="First Name" required="">
+                    <lable for="firstName">First Name</lable>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" name="lastName" id="lastName" placeholder="Last Name" required="">
+                    <lable for="lastName">Last Name</lable>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" name="email" id="email" placeholder="Email" required="">
+                    <lable for="email">Email</lable>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="username" name="username" id="username" placeholder="Username" required="">
+                    <lable for="username">Username</lable>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" name="password" id="password" placeholder="Password" required="">
+                    <lable for="password">Password</lable>
+                </div><br><br>
+                <input type="submit" class="btn" value="Sign Up" name="signUp"><br><br>
+            </form>
+            
+            <div class="links">
+                <p>Already Have Account?</p><br>
+                <button id="signInButton">Sign In </button>
+            </div>
+        </div>
+
+
+        <div class="container" id="signIn">
+            <h1 class="form-title">Sign In</h1>
+            <form method="post" action="main2.php">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="username" name="username" id="username" placeholder="Username" required="">
+                    <lable for="username">Username</lable>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" name="password" id="password" placeholder="Password" required="">
+                    <lable for="password">Password</lable>
+                </div><br><br>
+                <p class="recover">
+                    <a href="#">Recover Password</a>
+                </p>
+                <input type="submit" class="btn" value="Sign In" name="signIn"><br><br>
+            </form>
+            <div class="links">
+                <p>Don't have account yet?</p><br>
+                <button id="signUpButton">Sign Up</button>
+
+            </div>
+        </div>
+        <!--js file link-->
+        <script src="mainjs.js"></script>
+    </body>
+    </html>
